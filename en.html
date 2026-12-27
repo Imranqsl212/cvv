@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Imran — Software developer</title>
+  <meta name="description" content="Software developer in Bishkek. Tools for incident investigation, experiments with language models and open source contributions.">
+  <meta name="theme-color" content="#f8f6ef">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="alternate" hreflang="ru" href="index.html">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header>
+    <a href="#content" aria-label="Imran"><img src="mark.svg" width="42" height="42" alt=""></a>
+    <nav aria-label="Navigation">
+      <a href="#projects">Work</a>
+      <a href="#experience">Experience</a>
+      <a class="locale" href="index.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a>
+    </nav>
+  </header>
+  <main id="content">
+    <div class="intro">
+      <div>
+        <h1>Imran</h1>
+        <p class="role">Software developer in Bishkek</p>
+        <p class="lead">I build tools for investigating incidents and comparing software builds. I also study where language models go wrong when two solutions pass the same test.</p>
+        <p class="actions"><a href="https://github.com/Imranqsl212">GitHub <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><button hidden id="print">Print résumé</button></p>
+      </div>
+      <figure>
+        <figcaption>Where did the extra pixel come from?</figcaption>
+        <p>Both builds multiply the width by 3, divide by 4 and drop the fraction. Build B adds 2 before dividing.</p>
+        <div class="pixels" aria-hidden="true">
+          <span>A</span><div id="row-a" style="--n:6"></div><span id="size-a">6 px</span>
+          <span>B</span><div id="row-b" style="--n:7"></div><span id="size-b">7 px</span>
+        </div>
+        <div id="controls" hidden>
+          <label for="width">Original width<output id="value" for="width">9 px</output></label>
+          <input type="range" min="8" max="16" value="9" id="width">
+        </div>
+        <p id="result" aria-live="polite" aria-atomic="true">A = ⌊27 / 4⌋ = 6 px · B = ⌊29 / 4⌋ = 7 px</p>
+        <a href="https://github.com/Imranqsl212/ReverseMaxxing#where-did-the-extra-pixel-come-from">See the experiment <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      </figure>
+    </div>
+    <section id="projects">
+      <h2>Selected work</h2>
+      <article>
+        <div><h3>Blue SOC</h3><p class="stack">Go · Rust · React · TypeScript</p></div>
+        <p>Three exports triggered one alert. Follow a request through the logs, find the relevant event and save a regression test that will catch it next time.</p>
+        <div class="links"><a href="https://imranqsl212.github.io/BlueTeam-SOC/">Investigate <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://github.com/Imranqsl212/BlueTeam-SOC">Code <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+      </article>
+      <article>
+        <div><h3>ReverseMaxxing</h3><p class="stack">Python · Go · JavaScript · Swift</p></div>
+        <p>A local tool for comparing builds. Follow a changed result back to the calculation behind it. The pixel experiment above is a small example.</p>
+        <div class="links"><a href="https://imranqsl212.github.io/ReverseMaxxing/demo/index.html#en">Explore the call map <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://github.com/Imranqsl212/ReverseMaxxing">Code <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+      </article>
+      <article>
+        <div><h3>The Ten-Minute Stanford</h3><p class="stack">Python · pandas · OpenStreetMap</p></div>
+        <p>Alisher Sabitov and I modeled 283,079 possible transitions between classes. At a walking speed of 3 mph, 84.4% fit the ten-minute break.</p>
+        <div class="links"><a href="https://imranqsl212.github.io/ten-minute-stanford/">See the map <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://github.com/Imranqsl212/ten-minute-stanford">Code <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+      </article>
+      <article>
+        <div><h3>What a test can miss</h3><p class="stack">Python · LLM evaluation</p></div>
+        <p>A study of 30 Python libraries. In 191 of 271 cases where a model switched files, both choices passed the same test but produced different results on other inputs.</p>
+        <div class="links"><a href="https://github.com/Imranqsl212/AiResearch/blob/main/paper/caller_study/revision/intent/article.md">Read the study <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://github.com/Imranqsl212/AiResearch">Code <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+      </article>
+      <article>
+        <div><h3>Stockfish</h3><p class="stack">C++ · UCI</p></div>
+        <p>I proposed a fix that distinguishes an omitted search argument from an explicit depth of zero. A regression test checks that the root counts as one node.</p>
+        <div class="links"><a href="https://github.com/official-stockfish/Stockfish/pull/7526">PR #7526 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://github.com/official-stockfish/Stockfish/pull/7526/files">Code <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+      </article>
+    </section>
+    <section id="experience">
+      <h2>Experience and education</h2>
+      <article><h3>Mentor at Codify</h3><p>As a mentor and intern, I helped more than 100 students in six groups build their first projects, debug code and explain their decisions.</p></article>
+      <article><h3>Client work</h3><p>I’ve built web interfaces, Django APIs, Telegram bots and payment integrations. My work included transaction histories, reporting and access roles.</p></article>
+      <article><h3>Sensei Smart Glasses</h3><p>I worked on smart glasses for blind and low-vision users, combining text recognition, object detection and voice assistance.</p></article>
+      <article><h3>Education</h3><p>I completed the Georgetown Pre-College Cybersecurity Program and was admitted to the Stanford Computer Science Program with a 90% grant.</p></article>
+    </section>
+  </main>
+  <footer>
+    <div><strong>Open to internships and junior roles</strong>
+    <p>Kyrgyz, Russian and English</p></div>
+    <a href="https://github.com/Imranqsl212">github.com/Imranqsl212 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a>
+  </footer>
+</body>
+</html>

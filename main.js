@@ -1,35 +1,33 @@
-const revealElements = document.querySelectorAll(".reveal");
+// Both thumbnail builds use integer division on a positive pixel count.
+function thumbnailWidths(width) {
+  const scaled = 3 * width;
+  return [Math.floor(scaled / 4), Math.floor((scaled + 2) / 4)];
+}
 
-const revealObserver = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) {
-        return;
-      }
+function mountExperiment(root) {
+  const slider = root.querySelector('#width');
+  const display = root.querySelector('#value');
+  const result = root.querySelector('#result');
 
-      entry.target.classList.add("is-visible");
-      revealObserver.unobserve(entry.target);
-    });
-  },
-  {
-    threshold: 0.12,
-    rootMargin: "0px 0px -40px 0px",
-  },
-);
-
-revealElements.forEach((element) => revealObserver.observe(element));
-
-const progressBar = document.querySelector(".progress-line span");
-
-const updateProgress = () => {
-  if (!progressBar) {
-    return;
+  function render() {
+    const width = slider.valueAsNumber;
+    const [a, b] = thumbnailWidths(width);
+    display.value = width + ' px';
+    slider.setAttribute('aria-valuetext', display.value);
+    root.querySelector('#row-a').style.setProperty('--n', a);
+    root.querySelector('#row-b').style.setProperty('--n', b);
+    root.querySelector('#size-a').textContent = a + ' px';
+    root.querySelector('#size-b').textContent = b + ' px';
+    result.textContent = 'A = ⌊' + (3 * width) + ' / 4⌋ = ' + a +
+      ' px · B = ⌊' + (3 * width + 2) + ' / 4⌋ = ' + b + ' px';
   }
 
-  const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
-  const percent = scrollableHeight > 0 ? (window.scrollY / scrollableHeight) * 100 : 0;
-  progressBar.style.width = `${Math.min(percent, 100)}%`;
-};
+  slider.addEventListener('input', render);
+  render();
+  root.querySelector('#controls').hidden = false;
+}
 
-updateProgress();
-window.addEventListener("scroll", updateProgress, { passive: true });
+mountExperiment(document.querySelector('figure'));
+const printButton = document.querySelector('#print');
+printButton.addEventListener('click', () => window.print());
+printButton.hidden = false;

@@ -1,300 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Имран — CV</title>
-    <meta
-      name="description"
-      content="Одностраничный минималистичный CV-сайт Имрана: AI, full stack, security research, коммерческая разработка и product engineering."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="progress-line" aria-hidden="true"><span></span></div>
-
-    <main class="page">
-      <header class="hero card reveal">
-        <div class="hero-top">
-          <p class="eyebrow">Открыт к стажировкам и junior roles</p>
-          <span class="status-pill">Бишкек · Кыргызстан</span>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Imran — Разработчик</title>
+  <meta name="description" content="Разработчик из Бишкека. Инструменты для расследования инцидентов, исследования языковых моделей и вклад в открытые проекты.">
+  <meta name="theme-color" content="#f8f6ef">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="alternate" hreflang="ru" href="index.html">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержанию</a>
+  <header>
+    <a href="#content" aria-label="Imran"><img src="mark.svg" width="42" height="42" alt=""></a>
+    <nav aria-label="Навигация">
+      <a href="#projects">Проекты</a>
+      <a href="#experience">Опыт</a>
+      <a class="locale" href="en.html" lang="en" hreflang="en" aria-label="English">EN</a>
+    </nav>
+  </header>
+  <main id="content">
+    <div class="intro">
+      <div>
+        <h1>Imran</h1>
+        <p class="role">Разработчик из Бишкека</p>
+        <p class="lead">Делаю инструменты для расследования инцидентов и сравнения сборок. Исследую, как языковые модели выбирают между двумя решениями, когда оба проходят один тест.</p>
+        <p class="actions"><a href="https://github.com/Imranqsl212">GitHub <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><button hidden id="print">Распечатать резюме</button></p>
+      </div>
+      <figure>
+        <figcaption>Откуда лишний пиксель?</figcaption>
+        <p>Обе сборки умножают ширину на 3 и делят на 4, отбрасывая дробную часть. Сборка B перед делением прибавляет 2.</p>
+        <div class="pixels" aria-hidden="true">
+          <span>A</span><div id="row-a" style="--n:6"></div><span id="size-a">6 px</span>
+          <span>B</span><div id="row-b" style="--n:7"></div><span id="size-b">7 px</span>
         </div>
-        <div class="hero-grid">
-          <div>
-            <p class="identity">Imran / 16</p>
-            <h1>Имран</h1>
-            <p class="role">
-              Full Stack Engineer • Cybersecurity Researcher • AI Builder • Startup Founder
-            </p>
-            <p class="summary">
-              Самоучка с 5+ годами практики, который умеет закрывать продукт
-              целиком: интерфейсы, backend, API, платежи, Telegram,
-              AI-функции, автоматизацию и security-логику. Работал ментором в
-              Codify, делал коммерческие проекты на $10,000+, находил
-              уязвимости у крупных компаний в рамках bug bounty и строил
-              системы, которые должны быть не только быстрыми, но и надёжными.
-            </p>
-          </div>
-          <div class="contact-box">
-            <a href="mailto:anonymous@users.noreply.github.com">anonymous@users.noreply.github.com</a>
-            <a href="https://github.com/Imranqsl212" target="_blank" rel="noreferrer"
-              >github.com/Imranqsl212</a
-            >
-            <span>Русский / English / Кыргызча</span>
-          </div>
+        <div id="controls" hidden>
+          <label for="width">Исходная ширина<output id="value" for="width">9 px</output></label>
+          <input type="range" min="8" max="16" value="9" id="width">
         </div>
-      </header>
-
-      <section class="feature-banner card reveal">
-        <div class="feature-copy">
-          <p class="section-kicker">Stanford</p>
-          <h2>Зачислен на Stanford IT / Computer Science Program с 90% grant.</h2>
-          <p>
-            Сильный международный сигнал, который подтверждает не только
-            академический потенциал, но и уровень технической подготовки,
-            дисциплины и способности работать на высокой планке.
-          </p>
-        </div>
-        <div class="feature-metrics">
-          <article>
-            <strong>90%</strong>
-            <span>grant</span>
-          </article>
-          <article>
-            <strong>Stanford</strong>
-            <span>Computer Science / IT track</span>
-          </article>
-        </div>
-      </section>
-
-      <section class="cv-layout">
-        <aside class="sidebar">
-          <section class="card reveal">
-            <p class="section-kicker">Кратко</p>
-            <div class="stat-grid">
-              <article>
-                <strong>6+</strong>
-                <span>лет в программировании</span>
-              </article>
-              <article>
-                <strong>80+</strong>
-                <span>проектов на GitHub</span>
-              </article>
-              <article>
-                <strong>100+</strong>
-                <span>учеников через Codify</span>
-              </article>
-              <article>
-                <strong>$10k+</strong>
-                <span>коммерческих заказов</span>
-              </article>
-            </div>
-          </section>
-
-          <section class="card reveal">
-            <p class="section-kicker">Стек</p>
-            <div class="chip-group">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-              <span>React</span>
-              <span>Python</span>
-              <span>Django</span>
-              <span>FastAPI</span>
-              <span>SQL</span>
-              <span>PostgreSQL</span>
-              <span>Redis</span>
-              <span>Docker</span>
-              <span>Linux</span>
-              <span>Telegram Bot API</span>
-              <span>TON</span>
-              <span>OCR</span>
-              <span>Computer Vision</span>
-              <span>LLMs</span>
-              <span>Web Security</span>
-              <span>API Security</span>
-              <span>OSINT</span>
-            </div>
-          </section>
-
-          <section class="card reveal">
-            <p class="section-kicker">Ценности</p>
-            <ul class="compact-list">
-              <li>Собирать продукты, которые выдерживают реальную нагрузку и реальные ошибки.</li>
-              <li>Проектировать backend и security как фундамент, а не как поздний патч.</li>
-              <li>Учиться быстро, разбираться глубоко и не бояться сложных систем.</li>
-              <li>Брать ownership за результат, архитектуру и качество исполнения.</li>
-              <li>Давать команде не только код, но и инженерное мышление.</li>
-            </ul>
-          </section>
-        </aside>
-
-        <div class="content">
-          <section class="card reveal" id="experience">
-            <p class="section-kicker">Опыт</p>
-            <div class="entry-list">
-              <article class="entry">
-                <div class="entry-head">
-                  <h2>Mentor / Intern — Codify</h2>
-                  <span>с 12 лет</span>
-                </div>
-                <p>
-                  Работал в Codify как ментор и интерн: объяснял код, помогал
-                  собирать проекты, разбирал ошибки и прокачивал учеников не
-                  только по синтаксису, но и по инженерной практике.
-                  Сопровождал более 100 студентов в 6+ группах.
-                </p>
-              </article>
-
-              <article class="entry">
-                <div class="entry-head">
-                  <h2>Commercial Development</h2>
-                  <span>$10,000+</span>
-                </div>
-                <p>
-                  Выполнял коммерческие заказы на сумму свыше $10,000:
-                  full stack разработка, frontend-интерфейсы, backend-сервисы,
-                  Telegram-боты, автоматизация, интеграции с платежами,
-                  логирование, ролевые модели и архитектура, рассчитанная на
-                  масштабирование и контроль.
-                </p>
-              </article>
-
-              <article class="entry">
-                <div class="entry-head">
-                  <h2>Bug Bounty / Security Research</h2>
-                  <span>Responsible Disclosure</span>
-                </div>
-                <p>
-                  Находил уязвимости у крупных компаний в рамках bug bounty и
-                  responsible disclosure. Практически работал с web security,
-                  API security, OSINT и secure backend architecture, поэтому
-                  умею смотреть на продукт не только как разработчик, но и как
-                  исследователь атакующей поверхности.
-                </p>
-              </article>
-            </div>
-          </section>
-
-          <section class="card reveal" id="projects">
-            <p class="section-kicker">Проекты</p>
-            <div class="project-grid">
-              <article>
-                <h3>Sensei Smart Glasses</h3>
-                <p>
-                  AI-очки для незрячих и слабовидящих пользователей: computer
-                  vision, OCR, object detection, навигация и AI assistance. В
-                  рамках проекта работал с Дастаном Бекешевым над реальной
-                  продуктовой задачей с социальной ценностью.
-                </p>
-              </article>
-              <article>
-                <h3>Telegram Ecosystem</h3>
-                <p>
-                  Десятки Telegram-ботов и сервисов с оплатами, автоматизацией,
-                  AI-функциями, админ-панелями, парсингом, webhooks и крупными
-                  пользовательскими сценариями.
-                </p>
-              </article>
-              <article>
-                <h3>Financial Platforms</h3>
-                <p>
-                  Backend-системы с балансами, транзакциями, логированием,
-                  отчётностью, ролевой моделью и архитектурой, где важны
-                  прозрачность, контроль и безопасная обработка данных.
-                </p>
-              </article>
-              <article>
-                <h3>AI Systems</h3>
-                <p>
-                  AI-ассистенты, OCR-пайплайны, computer vision приложения,
-                  LLM-powered инструменты, automation flows и прикладные
-                  эксперименты с моделями.
-                </p>
-              </article>
-              <article>
-                <h3>TON / Web3 Integrations</h3>
-                <p>
-                  Интеграции с TON Blockchain, Telegram Web Apps, TonConnect,
-                  NFT и web3-логикой внутри реальных продуктов.
-                </p>
-              </article>
-              <article>
-                <h3>Open Source & Internal Tools</h3>
-                <p>
-                  80+ проектов на GitHub, включая собственные библиотеки,
-                  утилиты, pet-проекты, backend-инструменты, security-related
-                  эксперименты и инженерные наработки.
-                </p>
-              </article>
-            </div>
-          </section>
-
-          <section class="card reveal" id="skills">
-            <p class="section-kicker">Что я умею</p>
-            <div class="skill-columns">
-              <article>
-                <h3>Frontend</h3>
-                <p>
-                  HTML, CSS, JavaScript, React, адаптивные интерфейсы,
-                  dashboard-логика, Telegram Web Apps, быстрые продуктовые UI.
-                </p>
-              </article>
-              <article>
-                <h3>Backend</h3>
-                <p>
-                  Python, Django, FastAPI, SQL, PostgreSQL, Redis, webhook
-                  flows, payments, logging, roles, API design и архитектура
-                  backend-систем под реальные сценарии.
-                </p>
-              </article>
-              <article>
-                <h3>AI</h3>
-                <p>
-                  Computer Vision, OCR, NLP, LLMs, prompt engineering,
-                  automation, AI agents, интеграция моделей в продукты и
-                  рабочие процессы.
-                </p>
-              </article>
-              <article>
-                <h3>Security</h3>
-                <p>
-                  Bug bounty, responsible disclosure, web security, API
-                  security, OSINT, secure architecture mindset и практический
-                  опыт поиска уязвимостей.
-                </p>
-              </article>
-            </div>
-          </section>
-
-          <section class="card reveal" id="highlights">
-            <p class="section-kicker">Дополнительно</p>
-            <div class="highlights">
-              <p>
-                Зачислен на <strong>Stanford Computer Science Program</strong>
-                с <strong>90% grant</strong>, прошёл
-                <strong>Georgetown Pre-College Cybersecurity Program</strong>
-                с 50% scholarship, был <strong>FLEX Alternative Finalist</strong>.
-              </p>
-              <p>
-                Финалист и участник хакатонов и акселераторов, волонтёр,
-                организатор благотворительных инициатив, спортсмен с MVP
-                наградами. Техническая сила здесь сочетается с дисциплиной,
-                лидерством, публичной ответственностью и умением работать с
-                людьми.
-              </p>
-            </div>
-          </section>
-        </div>
-      </section>
-    </main>
-
-    <script src="main.js"></script>
-  </body>
+        <p id="result" aria-live="polite" aria-atomic="true">A = ⌊27 / 4⌋ = 6 px · B = ⌊29 / 4⌋ = 7 px</p>
+        <a href="https://github.com/Imranqsl212/ReverseMaxxing#where-did-the-extra-pixel-come-from">Разбор в ReverseMaxxing <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      </figure>
+    </div>
+    <section id="projects">
+      <h2>Избранные проекты</h2>
+      <article>
+        <div><h3>Blue SOC</h3><p class="stack">Go · Rust · React · TypeScript</p></div>
+        <p>Три выгрузки вызвали одно оповещение. В демо можно проследить путь запроса по логам, найти нужное событие и сохранить тест, который поймает его в следующий раз.</p>
+        <div class="links"><a href="https://imranqsl212.github.io/BlueTeam-SOC/">Открыть демо <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://github.com/Imranqsl212/BlueTeam-SOC">Код <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+      </article>
+      <article>
+        <div><h3>ReverseMaxxing</h3><p class="stack">Python · Go · JavaScript · Swift</p></div>
+        <p>Инструмент для сравнения сборок. Позволяет проследить, как изменение вычисления влияет на результат. Пример с пикселями выше взят из этого проекта.</p>
+        <div class="links"><a href="https://imranqsl212.github.io/ReverseMaxxing/demo/index.html#ru">Карта вызовов <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://github.com/Imranqsl212/ReverseMaxxing">Код <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+      </article>
+      <article>
+        <div><h3>Десять минут в Стэнфорде</h3><p class="stack">Python · pandas · OpenStreetMap</p></div>
+        <p>Вместе с Алишером Сабитовым мы смоделировали 283 079 возможных переходов между занятиями. При скорости 4,8 км/ч за десять минут можно пройти 84,4% маршрутов.</p>
+        <div class="links"><a href="https://imranqsl212.github.io/ten-minute-stanford/">Открыть карту <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://github.com/Imranqsl212/ten-minute-stanford">Код <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+      </article>
+      <article>
+        <div><h3>Что упускает тест</h3><p class="stack">Python · LLM evaluation</p></div>
+        <p>Исследование на 30 библиотеках Python. Из 271 случая, когда модель меняла выбор файла, в 191 оба варианта проходили один тест, но давали разные результаты на других входных данных.</p>
+        <div class="links"><a href="https://github.com/Imranqsl212/AiResearch/blob/main/paper/caller_study/revision/intent/article.md">Читать работу <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://github.com/Imranqsl212/AiResearch">Код <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+      </article>
+      <article>
+        <div><h3>Stockfish</h3><p class="stack">C++ · UCI</p></div>
+        <p>В своём pull request я разделил два случая — глубина поиска не задана или явно равна нулю. Регрессионный тест проверяет, что при нулевой глубине учитывается один корневой узел.</p>
+        <div class="links"><a href="https://github.com/official-stockfish/Stockfish/pull/7526">PR #7526 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://github.com/official-stockfish/Stockfish/pull/7526/files">Код <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+      </article>
+    </section>
+    <section id="experience">
+      <h2>Опыт и образование</h2>
+      <article><h3>Ментор в Codify</h3><p>На стажировке и в роли ментора я помогал более чем 100 студентам из шести групп собрать первые проекты, находить ошибки и объяснять свои решения.</p></article>
+      <article><h3>Коммерческая разработка</h3><p>Разрабатывал веб-интерфейсы, API на Django, Telegram-ботов и интеграции с платёжными сервисами. Реализовывал историю транзакций, отчёты и ролевые модели.</p></article>
+      <article><h3>Sensei Smart Glasses</h3><p>Работал над очками для незрячих и слабовидящих людей. Проект сочетал распознавание текста и объектов с голосовыми подсказками.</p></article>
+      <article><h3>Образование</h3><p>Окончил Georgetown Pre-College Cybersecurity Program. Получил приглашение на Stanford Computer Science Program с грантом 90%.</p></article>
+    </section>
+  </main>
+  <footer>
+    <div><strong>Открыт к стажировкам и позициям junior</strong>
+    <p>Кыргызский, русский и английский</p></div>
+    <a href="https://github.com/Imranqsl212">github.com/Imranqsl212 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a>
+  </footer>
+</body>
 </html>
