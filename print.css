@@ -1,0 +1,36 @@
+@page { size: A4; margin: 11mm 14mm; }
+:root { color-scheme: light; --text:#292b30; --light:#9b310b; --line:#d6d7db; }
+html, body, main > section:not(.hero), #security { color: #141519; background: white; }
+body { font-size: 9pt; line-height: 1.32; }
+header, .skip, .rank, .flag, .actions, .landscape, .glyph, svg, main > #experiment:not(.hero), h1::after { display: none !important; }
+.print-only { display: block !important; font-size: 9pt; margin-top: 5pt; }
+* { animation: none !important; transition: none !important; }
+main > section:not(.hero), .hero .wrap, .wrap, .stage, .split, footer { width: 100%; display: block; margin: 0; padding: 0; min-height: auto; border: 0; }
+.hero { overflow: visible; }
+h1 { margin: 0 0 3pt; font-size: 29pt; color: #131416; line-height: 1.1; }
+.city { float: right; color: #414245; font-size: 8pt; line-height: 29pt; }
+.role { font-size: 13pt; color: #ad340b; }
+.lead { margin: 6pt 0 0; font-size: 10pt; max-width: none; }
+h2 { font-size: 16pt; margin: 12pt 0 6pt; letter-spacing: -.04em; }
+h3, .security-copy h3 { font-size: 10.5pt; line-height: 1.15; }
+.security-copy h3:first-child, .security-copy p:first-of-type { display: none; }
+.security-copy p { font-size: 9.5pt; margin: 3pt 0; }
+.security-copy h3 a, p a, .links a, .links a + a { color: #883211; text-decoration: underline; text-underline-offset: 1pt; }
+.security-copy p + h3 { margin: 0; }
+.security-copy ul { display: flex; justify-content: space-between; margin: 6pt 0; }
+.security-copy li, .security-copy li:last-child { border: 0; }
+.security-copy li a { display: flex; gap: 4pt; min-height: 0; }
+.security-copy li strong, .total, .position { font: 520 9pt/1.25 Geist,sans-serif; }
+article, .history article { display: grid; grid-template-columns: 30% 1fr; gap: 1pt 3%; padding: 5.25pt 0; min-height: 0; break-inside: avoid; align-items: start; }
+.project-name { display: block; grid-row: span 2; }
+.stack { margin-top: 3pt; font: 450 8.5pt/1.25 Geist,sans-serif; color: #4a4a4a; }
+article p, .history p { font-size: 9pt; max-width: none; }
+.links { flex-direction: row; gap: 11pt; justify-self: start; }
+.links a { min-height: 0; font-size: 8.5pt; }
+footer { margin-top: 8pt; border-top: 1pt solid var(--line); padding-top: 7pt; }
+footer strong { font-size: 10pt; max-width: none; }
+footer p { margin-top: 3pt; }
+
+.history h3, .history p, article > p, .links, .project-name { grid-column: auto; }
+.security-copy { padding: 0; }
+#menu { display: none; }

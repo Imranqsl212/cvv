@@ -1,90 +1,175 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-type="software" data-buttons="pill">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Imran — Software developer</title>
-  <meta name="description" content="Software developer in Bishkek. Tools for incident investigation, experiments with language models and open source contributions.">
-  <meta name="theme-color" content="#f8f6ef">
-  <link rel="alternate" hreflang="en" href="en.html">
-  <link rel="alternate" hreflang="ru" href="index.html">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <title>Imran — Software engineer and bug hunter</title>
+  <meta name="description" content="Imran, software engineer and bug hunter from Bishkek. My team B4 reached 17th worldwide on CTFtime in 2026.">
+  <meta name="theme-color" content="#0e0f11">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Imran — Software engineer and bug hunter">
+  <meta property="og:description" content="Imran, software engineer and bug hunter from Bishkek. My team B4 reached 17th worldwide on CTFtime in 2026.">
+  <meta property="og:image" content="https://imranqsl212.github.io/cvv/assets/share-en.jpg">
+  <meta property="og:image:alt" content="Imran — software engineer and bug hunter from Bishkek">
+  <meta property="og:url" content="https://imranqsl212.github.io/cvv/en.html">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://imranqsl212.github.io/cvv/en.html">
+  <link rel="alternate" hreflang="en" href="https://imranqsl212.github.io/cvv/en.html">
+  <link rel="alternate" hreflang="ru" href="https://imranqsl212.github.io/cvv/">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="print.css" media="print">
   <script defer src="main.js"></script>
 </head>
 <body>
-  <a class="skip" href="#content">Skip to content</a>
-  <header>
-    <a href="#content" aria-label="Imran"><img src="mark.svg" width="42" height="42" alt=""></a>
-    <nav aria-label="Navigation">
-      <a href="#projects">Work</a>
-      <a href="#experience">Experience</a>
-      <a class="locale" href="index.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a>
-    </nav>
+  <!-- Software portfolio. Graphite and orange, Geist, centered navigation and seasonal team scores. -->
+  <header class="nav">
+    <div class="wrap bar">
+      <a class="skip skip-link" href="#content">Skip to content</a>
+      <a class="brand" href="#content" aria-label="Imran"><img src="mark.svg" width="38" height="38" alt="">Imran</a>
+      <button id="menu" type="button" aria-expanded="false" aria-controls="sections" aria-label="Menu" hidden><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M3 17h18"/></svg></button>
+      <nav id="sections" aria-label="Navigation">
+        <a href="#security">Security</a>
+        <a href="#projects">Work</a>
+        <a href="#experiment">Pixel lab</a>
+        <a href="#experience">Experience</a>
+      </nav>
+      <div class="tools">
+        <a class="locale" href="index.html" lang="ru" hreflang="ru" aria-label="Русский"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M2 12h20M12 2c-6 5-6 15 0 20 6-5 6-15 0-20"/></svg>RU</a>
+        <a class="button small" href="Imran-EN.pdf" download><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 16v4h16v-4"/></svg>Résumé<span>PDF</span></a>
+      </div>
+    </div>
   </header>
   <main id="content">
-    <div class="intro">
-      <div>
-        <h1>Imran</h1>
-        <p class="role">Software developer in Bishkek</p>
-        <p class="lead">I build tools for investigating incidents and comparing software builds. I also study where language models go wrong when two solutions pass the same test.</p>
-        <p class="actions"><a href="https://github.com/Imranqsl212">GitHub <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><button hidden id="print">Print résumé</button></p>
+    <section class="hero" data-enter>
+      <div class="wrap">
+        <div class="stage hero-text">
+          <div class="landscape">
+            <picture>
+              <source media="(max-width: 749px)" srcset="assets/ridge.webp 805w, assets/summit.webp 1226w"
+                      sizes="100vw" width="1226" height="1075">
+              <img src="assets/ala-too.webp" srcset="assets/range.webp 1640w, assets/ala-too.webp 2520w"
+                   sizes="(max-width: 950px) 125vw, (max-width: 1120px) 112vw, 100vw"
+                   width="2520" height="1344" alt="" fetchpriority="high">
+            </picture>
+          </div>
+          <div class="identity">
+            <p class="city"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Bishkek, Kyrgyzstan</p>
+            <h1>Imran</h1>
+            <p class="role">Software engineer and bug hunter</p>
+            <p class="lead">I’ve found vulnerabilities in banking services. My team B4 reached 17th worldwide on CTFtime in 2026.</p>
+            <div class="actions"><a class="button primary" href="#projects">Explore projects <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17M5 13l7 7 7-7"/></svg></a><a class="button" href="https://github.com/Imranqsl212"><img src="assets/github.svg" width="20" height="20" alt="">GitHub <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a></div>
+            <p class="print-only"><a href="https://github.com/Imranqsl212">github.com/Imranqsl212</a> · <a href="https://imranqsl212.github.io/cvv/en.html">https://imranqsl212.github.io/cvv/en.html</a></p>
+          </div>
+        </div>
+        <div class="rank" aria-label="B4 team standings on CTFtime in 2026" role="group">
+          <a class="team" href="https://ctftime.org/team/431075"><span class="prize"><svg aria-hidden="true" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v5a6 6 0 1 1-12 0V3M6 5H2v1a6 6 0 0 0 5 6M18 5h4v1a6 6 0 0 1-5 6M12 14v4M6 21h12M9 21l1-3h4l1 3"/></svg></span><span>B4 <small>CTFtime 2026</small></span></a>
+          <div><strong data-count>#17</strong> worldwide</div>
+          <div><strong data-count>#1</strong> in Kyrgyzstan</div>
+          <div><strong data-count>31</strong> events</div>
+          <a class="rank-link" href="https://ctftime.org/stats/2026/KG">View standings <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a>
+        </div>
       </div>
-      <figure>
-        <figcaption>Where did the extra pixel come from?</figcaption>
-        <p>Both builds multiply the width by 3, divide by 4 and drop the fraction. Build B adds 2 before dividing.</p>
-        <div class="pixels" aria-hidden="true">
-          <span>A</span><div id="row-a" style="--n:6"></div><span id="size-a">6 px</span>
-          <span>B</span><div id="row-b" style="--n:7"></div><span id="size-b">7 px</span>
+    </section>
+    <section id="security">
+      <div class="wrap">
+        <h2>Cybersecurity</h2>
+        <div class="split">
+          <div class="security-copy">
+            <h3>Bug hunting</h3>
+            <p>I look for vulnerabilities in banking services. I also build <a href="https://imranqsl212.github.io/BlueTeam-SOC/">Blue SOC</a>, a tool that helps developers trace a request through logs and turn an incident into a regression test.</p>
+            <h3><a href="https://ctftime.org/team/431075">Bishkek Bureau of Binary Bandits <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a></h3>
+            <p>I compete as <a href="https://ctftime.org/user/260994">Imranqsl212</a>. B4 ranked 1st in Kyrgyzstan in the <a href="https://ctftime.org/stats/2026/KG">2026 CTFtime season</a>. Our team won two qualifiers and took second at TJCTF.</p>
+            <ul aria-label="Selected B4 results in 2026">
+              <li><a href="https://ctftime.org/event/3104"><span class="position">#1</span><strong>OmniCTF Quals</strong><span class="total">of 778</span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a></li>
+              <li><a href="https://ctftime.org/event/3364/"><span class="position">#1</span><strong>Securinets CTF Quals</strong><span class="total">of 321</span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a></li>
+              <li><a href="https://ctftime.org/event/3195"><span class="position">#2</span><strong>TJCTF</strong><span class="total">of 947</span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a></li>
+            </ul>
+          </div>
+          <div class="flag">
+            <img loading="lazy" src="assets/team.webp" srcset="assets/flag.webp 700w, assets/team.webp 1152w"
+                 sizes="(max-width: 749px) 89vw, (max-width: 1480px) 43vw, 648px"
+                 alt="" width="1152" height="840">
+          </div>
         </div>
-        <div id="controls" hidden>
-          <label for="width">Original width<output id="value" for="width">9 px</output></label>
-          <input type="range" min="8" max="16" value="9" id="width">
-        </div>
-        <p id="result" aria-live="polite" aria-atomic="true">A = ⌊27 / 4⌋ = 6 px · B = ⌊29 / 4⌋ = 7 px</p>
-        <a href="https://github.com/Imranqsl212/ReverseMaxxing#where-did-the-extra-pixel-come-from">See the experiment <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a>
-      </figure>
-    </div>
+      </div>
+    </section>
     <section id="projects">
-      <h2>Selected work</h2>
-      <article>
-        <div><h3>Blue SOC</h3><p class="stack">Go · Rust · React · TypeScript</p></div>
-        <p>Three exports triggered one alert. Follow a request through the logs, find the relevant event and save a regression test that will catch it next time.</p>
-        <div class="links"><a href="https://imranqsl212.github.io/BlueTeam-SOC/">Investigate <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://github.com/Imranqsl212/BlueTeam-SOC">Code <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
-      </article>
-      <article>
-        <div><h3>ReverseMaxxing</h3><p class="stack">Python · Go · JavaScript · Swift</p></div>
-        <p>A local tool for comparing builds. Follow a changed result back to the calculation behind it. The pixel experiment above is a small example.</p>
-        <div class="links"><a href="https://imranqsl212.github.io/ReverseMaxxing/demo/index.html#en">Explore the call map <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://github.com/Imranqsl212/ReverseMaxxing">Code <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
-      </article>
-      <article>
-        <div><h3>The Ten-Minute Stanford</h3><p class="stack">Python · pandas · OpenStreetMap</p></div>
-        <p>Alisher Sabitov and I modeled 283,079 possible transitions between classes. At a walking speed of 3 mph, 84.4% fit the ten-minute break.</p>
-        <div class="links"><a href="https://imranqsl212.github.io/ten-minute-stanford/">See the map <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://github.com/Imranqsl212/ten-minute-stanford">Code <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
-      </article>
-      <article>
-        <div><h3>What a test can miss</h3><p class="stack">Python · LLM evaluation</p></div>
-        <p>A study of 30 Python libraries. In 191 of 271 cases where a model switched files, both choices passed the same test but produced different results on other inputs.</p>
-        <div class="links"><a href="https://github.com/Imranqsl212/AiResearch/blob/main/paper/caller_study/revision/intent/article.md">Read the study <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://github.com/Imranqsl212/AiResearch">Code <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
-      </article>
-      <article>
-        <div><h3>Stockfish</h3><p class="stack">C++ · UCI</p></div>
-        <p>I proposed a fix that distinguishes an omitted search argument from an explicit depth of zero. A regression test checks that the root counts as one node.</p>
-        <div class="links"><a href="https://github.com/official-stockfish/Stockfish/pull/7526">PR #7526 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://github.com/official-stockfish/Stockfish/pull/7526/files">Code <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
-      </article>
+      <div class="wrap">
+        <h2>Selected projects</h2>
+        <div class="project-list">
+          <article>
+            <div class="project-name"><span class="glyph"><svg aria-hidden="true" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 6v5c0 6 9 11 9 11s9-5 9-11V6zM8 12l2.5 2.5L16 9"/></svg></span><div><h3>Blue SOC</h3><p class="stack">Go · Rust · React · TypeScript</p></div></div>
+            <p>Three exports triggered one alert. Follow a request through the logs, find the relevant event and save a regression test that will catch it next time.</p>
+            <div class="links"><a href="https://imranqsl212.github.io/BlueTeam-SOC/">Investigate <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a><a href="https://github.com/Imranqsl212/BlueTeam-SOC">Code <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a></div>
+          </article>
+          <article>
+            <div class="project-name"><span class="glyph"><svg aria-hidden="true" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m2 6 10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></svg></span><div><h3>ReverseMaxxing</h3><p class="stack">Python · Go · JavaScript · Swift</p></div></div>
+            <p>Compare builds locally and trace a difference back to the calculation that caused it, such as rounding a thumbnail width.</p>
+            <div class="links"><a href="https://imranqsl212.github.io/ReverseMaxxing/demo/index.html#en">Explore the call map <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a><a href="https://github.com/Imranqsl212/ReverseMaxxing">Code <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a></div>
+          </article>
+          <article>
+            <div class="project-name"><span class="glyph"><svg aria-hidden="true" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v15l-7 3V6l7-3 6 3 7-3v15l-7 3-6-3M15 6v15"/></svg></span><div><h3>The Ten-Minute Stanford</h3><p class="stack">Python · pandas · OpenStreetMap</p></div></div>
+            <p>Alisher Sabitov and I modeled 283,079 possible transitions between classes. At a walking speed of 3 mph, 84.4% fit the ten-minute break.</p>
+            <div class="links"><a href="https://imranqsl212.github.io/ten-minute-stanford/">See the map <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a><a href="https://github.com/Imranqsl212/ten-minute-stanford">Code <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a></div>
+          </article>
+          <article>
+            <div class="project-name"><span class="glyph"><svg aria-hidden="true" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h10l4 4v14H5zM14 3v5h5M9 12h6M9 16h4"/></svg></span><div><h3>What a test can miss</h3><p class="stack">Python · LLM evaluation</p></div></div>
+            <p>A study of 30 Python libraries. In 191 of 271 cases where a model switched files, both choices passed the same test but produced different results on other inputs.</p>
+            <div class="links"><a href="https://github.com/Imranqsl212/AiResearch/blob/main/paper/caller_study/revision/intent/article.md">Read the study <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a><a href="https://github.com/Imranqsl212/AiResearch">Code <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a></div>
+          </article>
+          <article>
+            <div class="project-name"><span class="glyph"><svg aria-hidden="true" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21h13M6 18c0-4 5-6 5-9l-6 3-2-3 6-6 3 1 2-2c6 3 1 9 5 16zM9 7h.1"/></svg></span><div><h3>Stockfish</h3><p class="stack">C++ · UCI</p></div></div>
+            <p>I proposed a fix that distinguishes an omitted search argument from an explicit depth of zero. A regression test checks that the root counts as one node.</p>
+            <div class="links"><a href="https://github.com/official-stockfish/Stockfish/pull/7526">PR #7526 <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a><a href="https://github.com/official-stockfish/Stockfish/pull/7526/files">Code <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="experiment">
+      <div class="wrap split">
+        <div>
+          <h2>Where did the extra pixel come from?</h2>
+          <p>Both builds scale an image to three quarters of its width. A drops the fraction. B rounds to the nearest pixel.</p>
+          <p>At 9 pixels the results differ. At 11 they agree.</p>
+          <a href="https://github.com/Imranqsl212/ReverseMaxxing#where-did-the-extra-pixel-come-from">Read the ReverseMaxxing example <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a>
+        </div>
+        <figure class="app-frame" aria-label="Compare two rounding methods">
+          <div class="file">ReverseMaxxing <span>/</span> sizing.c</div>
+          <div class="pixels" aria-hidden="true">
+            <span>A</span><div id="row-a" style="--n:6"></div><span id="size-a">6 px</span>
+            <span>B</span><div id="row-b" style="--n:7"></div><span id="size-b">7 px</span>
+          </div>
+          <div id="controls" hidden>
+            <label for="width">Original width<output id="value" for="width">9 px</output></label>
+            <input type="range" min="8" max="16" value="9" id="width">
+          </div>
+          <p id="result" aria-live="polite" aria-atomic="true">A = ⌊27 / 4⌋ = 6 px · B = ⌊29 / 4⌋ = 7 px</p>
+        </figure>
+      </div>
     </section>
     <section id="experience">
-      <h2>Experience and education</h2>
+      <div class="wrap">
+        <h2>Experience and education</h2>
+        <div class="history">
       <article><h3>Mentor at Codify</h3><p>As a mentor and intern, I helped more than 100 students in six groups build their first projects, debug code and explain their decisions.</p></article>
       <article><h3>Client work</h3><p>I’ve built web interfaces, Django APIs, Telegram bots and payment integrations. My work included transaction histories, reporting and access roles.</p></article>
       <article><h3>Sensei Smart Glasses</h3><p>I worked on smart glasses for blind and low-vision users, combining text recognition, object detection and voice assistance.</p></article>
       <article><h3>Education</h3><p>I completed the Georgetown Pre-College Cybersecurity Program and was admitted to the Stanford Computer Science Program with a 90% grant.</p></article>
+        </div>
+        <footer>
+          <div><strong>Open to internships and junior roles</strong>
+            <p>Kyrgyz, Russian and English</p></div>
+          <div class="actions">
+            <button class="button" hidden id="print">Print résumé</button>
+            <a class="button primary" href="https://github.com/Imranqsl212">GitHub <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a>
+          </div>
+        </footer>
+      </div>
     </section>
   </main>
-  <footer>
-    <div><strong>Open to internships and junior roles</strong>
-    <p>Kyrgyz, Russian and English</p></div>
-    <a href="https://github.com/Imranqsl212">github.com/Imranqsl212 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5" stroke="currentColor" stroke-width="1.6"/></svg></a>
-  </footer>
 </body>
 </html>

@@ -1,33 +1,40 @@
-# Imran · Portfolio
+# Imran
 
-[Read in English](https://imranqsl212.github.io/cvv/en.html) · [Читать на русском](https://imranqsl212.github.io/cvv/)
+[Portfolio in English](https://imranqsl212.github.io/cvv/en.html) · [На русском](https://imranqsl212.github.io/cvv/) · [English PDF](Imran-EN.pdf) · [PDF на русском](Imran-RU.pdf)
 
-A bilingual résumé with direct links to source code, interactive demos, a research paper and a C++ contribution. The same pages print as one-page A4 résumés.
+![The portfolio cover with a sunset over a mesh of mountain ridges](assets/share-en.jpg)
 
-## Try the pixel experiment
+This is my bilingual software engineering and cybersecurity portfolio. I compete with [Bishkek Bureau of Binary Bandits](https://ctftime.org/team/431075). In the [2026 CTFtime season](https://ctftime.org/stats/2026/KG), B4 reached 17th worldwide and 1st in Kyrgyzstan.
 
-Move the width slider from 9 to 11. At 9 pixels one build returns 6 and the other returns 7. At 11, both return 8. The two integer calculations illustrate the [ReverseMaxxing example](https://github.com/Imranqsl212/ReverseMaxxing#where-did-the-extra-pixel-come-from).
+## Where did the extra pixel come from?
 
-The page computes the example locally. It does not run native binaries or contact a server.
+In the [interactive example](https://imranqsl212.github.io/cvv/en.html#experiment), move the width slider from 9 to 11. At 9 pixels one build returns 6 and the other returns 7. At 11, both return 8. The [ReverseMaxxing example](https://github.com/Imranqsl212/ReverseMaxxing#where-did-the-extra-pixel-come-from) explains the two integer calculations.
 
-## Run and verify
+The page computes the values locally. No binaries, server or account are required.
 
-Open either HTML file directly, or run a local server.
+## Run locally
+
+Open [index.html](index.html) or [en.html](en.html) directly, or start a local server.
 
 ~~~sh
 python3 -m http.server 8000 --bind 127.0.0.1
 ~~~
 
-Both [Russian](index.html) and [English](en.html) pages contain complete static content. [JavaScript](main.js) adds a keyboard-operated slider and a print shortcut. With scripts off, the initial calculation and all project links remain available. [Styles](styles.css) include small-screen and print layouts.
+Both files contain the full résumé. [main.js](main.js) adds the menu, print shortcut, slider and an entrance for the ranking figures. Without JavaScript the initial calculation, résumé downloads and external links are available. The landscape is rendered ahead of time and sized for the screen using WebP sources. Fonts, icons and images load from this repository.
 
-The optional browser tests use a locally installed Chromium browser and Playwright.
+## Verify and export
+
+The optional tests use Playwright. Set BROWSER_PATH to a local Chromium executable to skip installing a browser.
 
 ~~~sh
 npm install --no-save --package-lock=false playwright
 npx playwright install chromium
+node tests/export.cjs
 node tests/portfolio.cjs
 ~~~
 
-The tests run offline at five viewport widths, exercise the two rounding cases and check navigation in each direction. Set BROWSER_PATH to use an existing Chromium-based browser.
+After editing the content, run the export script to refresh the two PDFs. It checks that each résumé fits on one A4 page using [print.css](print.css). The offline tests check both languages at seven widths from 320 to 1440 pixels. They cover local anchors, team standings, PDF links, fonts, navigation, the keyboard and rounding behavior.
 
-Source Serif 4 is served locally under the [SIL Open Font License](fonts/OFL.txt). The Latin and Cyrillic files come from the Fontsource package at version 6.0.1.
+## Credits
+
+The two fonts are [Geist](fonts/LICENSE-geist.txt) and [Geist Mono](fonts/LICENSE-geist-mono.txt) from Fontsource under the SIL Open Font License. The GitHub mark comes from [Devicon](https://github.com/devicons/devicon) under the [MIT license](assets/devicon-LICENSE.txt). The illustrated landscape and B4 pennant were created for this site.
